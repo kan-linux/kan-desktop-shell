@@ -5,6 +5,11 @@
 
 # Kan-desktop-shell
 
+## Overview
+
+Kan-desktop-shell(or Kan-Desktop-Shell, or KDS) is the desktop shell of Kan-Linux.
+
+
 After evaluating and researching various Linux desktop environments including GNOME, KDE, Xfce, LXQt, Noctalia, Dux Shell, Pop!_OS COSMIC, Deepin DDE, and Omarchy desktop shell, we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) as the default desktop for the current Kan-Linux release.
 
 The primary reasons for this choice are as follows:
