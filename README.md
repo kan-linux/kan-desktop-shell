@@ -1,3 +1,8 @@
+<p align="center">
+  <strong>English</strong> |
+  <a href="/docs/README.zh-CN.md">中文</a>
+</p>
+
 # Kan-desktop-shell
 
 After evaluating and researching various Linux desktop environments including GNOME, KDE, Xfce, LXQt, Noctalia, Dux Shell, Pop!_OS COSMIC, Deepin DDE, and Omarchy desktop shell, we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) as the default desktop for the current Kan-Linux release.
