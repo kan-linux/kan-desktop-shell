@@ -12,16 +12,14 @@ This project is the customized desktop shell in Kan-Linux, based on DHH's omarch
 
 - 与传统发行版的桌面截然不同的用户体验
 
-- 高度可裁剪
-
-- 易于裁剪
+- 易于裁剪(高度可裁剪)
 
 主要风险:
 
-- 与quickshell 高度绑定, 上游quickshell自2026-10-22日以来已经停止更新 (可能因为quickshell核心作者已经是Omarchy Linux核心成员)
+- 与quickshell 高度绑定, 上游quickshell自2026-10-22日以来已经停止更新 (可能因为quickshell核心作者已经是Omarchy Linux核心成员),因而无法得到与Omarchy Linux完全一致的UX体验.
 
 
-但Omarchy desktop shell的设计对传统桌面是很好的启发:到底什么样的交互设计才是更好的交互设计?传统桌面发行版千篇一律的风格尤其是高度模仿Windows的UI/UX风格就一定好吗?
+Omarchy desktop shell的UI/UX设计对传统Linux桌面是很好的启发:到底什么样的交互设计才是更好的交互设计?传统桌面发行版千篇一律的风格尤其是高度模仿Windows的UI/UX风格就一定好吗?
 
 
 本项目为完全开源项目,便于在Kan-Linux中修改,测试.
