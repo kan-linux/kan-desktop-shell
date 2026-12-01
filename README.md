@@ -40,6 +40,15 @@ We welcome Rust, C++, and UI/UX specialists to join us. Drawing on the design ph
 
 - kan-v0.3.2
   https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.2, the released branch in Kan-Linux v0.3.2
+
+## Acknowledgements
+- Thanks to [Omarchy's desktop shell](https://github.com/omacom/omarchy)
+- Thanks to the entire Linux community(various tech orgs, such as Redhat(RHEL/Fedora/QEMU), SPI(Debian), Linux Foundation, Linaro, Canonical(Ubuntu), System76(Pop!_OS), UnionTech(Deepin/UOS)... and tech stacks)
+
+
+## Trademarks
+This project may include trademarks or logos belonging to third parties. Use of any third-party trademarks is governed by their respective policies.
+  
   
 ## License
 
