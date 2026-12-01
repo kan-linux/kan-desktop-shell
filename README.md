@@ -19,13 +19,12 @@ The UI/UX design of Omarchy desktop shell offers valuable inspiration for tradit
 
 This codebase is fully open source, allowing straightforward modification and testing within Kan-Linux.
 
-We welcome Rust, C++, and UI/UX specialists to join us. Drawing on the design philosophy of Omarchy desktop shell, we aim to build kan-desktop-shell with 100% independent intellectual property rights:
-
+We welcome C++, Rust and UI/UX specialists to join us.
+We are interested in exploring alternative native implementations of kan-desktop-shell, inspired by the design philosophy of Omarchy desktop shell:
 - kan-desktop-shell is currently a maintained downstream fork of Omarchy desktop shell.
-
-- For the long term, we are exploring a full, clean-room implementation in C++ or Rust, following our established minimal UX design. This will eliminate dependency on the original codebase, while preserving the streamlined workflow we have refined.
-
+- Over the long term, we may consider a fresh implementation in C++ or Rust. This would let us move away from the upstream codebase while keeping our preferred minimal workflow.
 - Until then, this fork remains our stable desktop solution for Kan-Linux, maintained under the MIT license.
+
 
 
 ## Branches
