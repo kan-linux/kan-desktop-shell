@@ -1,0 +1,48 @@
+# Kan-desktop-shell
+
+After evaluating and researching various Linux desktop environments including GNOME, KDE, Xfce, LXQt, Noctalia, Dux Shell, Pop!_OS COSMIC, Deepin DDE, and Omarchy desktop shell, we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) as the default desktop for the current Kan-Linux release.
+
+The primary reasons for this choice are as follows:
+- Tasteful desktop shell
+- A user experience that stands apart from desktops on conventional Linux distributions
+- Highly flexible and easy to trim down
+
+Key risks:
+- Tightly coupled to Quickshell. Upstream Quickshell has not received updates since 2026-10-22, likely because its core developer is a key member of the Omarchy Linux team. Consequently, we cannot guarantee a UX experience identical to official Omarchy Linux.
+
+The UI/UX design of Omarchy desktop shell offers valuable inspiration for traditional Linux desktops: what constitutes better interaction design? Is the conventional, Windows-like UI/UX adopted by most classic Linux distributions inherently superior?
+
+This codebase is fully open source, allowing straightforward modification and testing within Kan-Linux.
+
+We welcome Rust, C++, and UI/UX specialists to join us. Drawing on the design philosophy of Omarchy desktop shell, we aim to build kan-desktop-shell with 100% independent intellectual property rights:
+
+- kan-desktop-shell is currently a maintained downstream fork of Omarchy desktop shell.
+
+- For the long term, we are exploring a full, clean-room implementation in C++ or Rust, following our established minimal UX design. This will eliminate dependency on the original codebase, while preserving the streamlined workflow we have refined.
+
+- Until then, this fork remains our stable desktop solution for Kan-Linux, maintained under the MIT license.
+
+
+## Branches
+
+- master
+  https://github.com/kan-linux/kan-desktop-shell/tree/master, the default branch
+
+- quattro
+
+  https://github.com/kan-linux/kan-desktop-shell/tree/quattro, track upstream Omarchy desktop shell
+
+- i18n-sync
+  https://github.com/kan-linux/kan-desktop-shell/tree/i18n-sync, track upstream Omarchy desktop shell
+
+- kan-v0.3.3
+  https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.3, the released branch in Kan-Linux v0.3.3
+
+- kan-v0.3.2
+  https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.2, the released branch in Kan-Linux v0.3.2
+  
+## License
+
+Omarchy desktop shell is a tasteful Linux desktop shell by DHH. Read more at [omarchy.org](https://omarchy.org).Omarchy desktop shell is released under the [MIT License](https://opensource.org/licenses/MIT). 
+
+Kan-desktop-shell is released under the [MIT License](https://github.com/kan-linux/kan/blob/master/LICENSE)
