@@ -22,6 +22,8 @@ Omarchy desktop shell的UI/UX设计对传统Linux桌面是很好的启发:到底
 
 欢迎Rust, C++, UI/UX专家加入本项目,借鉴Omarchy desktop shell的设计理念,打造100%自有知识产权的kan-desktop-shell.
 
+为了便于沟通,交流,本项目默认使用中文.
+
 
 ## License
 
