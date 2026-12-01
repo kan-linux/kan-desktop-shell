@@ -24,7 +24,19 @@ Omarchy desktop shell的UI/UX设计对传统Linux桌面是很好的启发:到底
 
 为了便于沟通,交流,本项目默认使用中文.
 
+## Branches
 
+- master
+  https://github.com/kan-linux/kan-desktop-shell/tree/master, the default branch
+
+- quattro
+
+  https://github.com/kan-linux/kan-desktop-shell/tree/quattro, track upstream Omarchy desktop shell
+
+- i18n-sync
+  https://github.com/kan-linux/kan-desktop-shell/tree/i18n-sync, track upstream Omarchy desktop shell
+
+  
 ## License
 
 Omarchy desktop shell is a tasteful Linux desktop shell by DHH. Read more at [omarchy.org](https://omarchy.org).Omarchy desktop shell is released under the [MIT License](https://opensource.org/licenses/MIT). 
