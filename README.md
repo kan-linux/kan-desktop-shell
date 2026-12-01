@@ -1,6 +1,6 @@
 # Kan-desktop-shell
 
-在分析/调研了GNOME, KDE, xfce, lxqt, noctalia, Dux shell, Pop!_OS Comisc, Deepin DDE, Omarchy desktop shell等不同Linux 桌面后,  我们最终选择了Omarchy desktop shell 作为 当前 Kan-Linux的默认桌面.
+在分析/调研了GNOME, KDE, xfce, lxqt, noctalia, Dux shell, Pop!_OS Comisc, Deepin DDE, Omarchy desktop shell等不同Linux 桌面后,  我们最终选择了[Omarchy desktop shell](https://github.com/omacom/omarchy) 作为 当前 Kan-Linux的默认桌面.
 
 主要原因如下:
 
