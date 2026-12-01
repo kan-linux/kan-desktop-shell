@@ -5,7 +5,7 @@
   <strong>简体中文</strong> 
 </p>
 
-在分析/调研了GNOME, KDE, xfce, lxqt, noctalia, Dux shell, Pop!_OS Comisc, Deepin DDE, Omarchy desktop shell等不同Linux 桌面后,  我们最终选择了[Omarchy desktop shell](https://github.com/omacom/omarchy) 作为 当前 Kan-Linux的默认桌面.
+在分析/调研了GNOME, KDE, [Xfce](https://www.xfce.org/), [LXQt](https://lxqt-project.org/), [Noctalia](https://noctalia.dev/), [Dux Shell](https://duxlabs.dev/), [Pop!_OS COSMIC](https://system76.com/cosmic), [Deepin DDE](https://www.deepin.org/zh/dde/), and [Omarchy desktop shell](https://github.com/omacom/omarchy), we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) 等不同Linux 桌面后,  我们最终选择了[Omarchy desktop shell](https://github.com/omacom/omarchy) 作为 当前 Kan-Linux的默认桌面(DDE的确漂亮美观,但是非常不容易裁剪,尤其是在Qt之上又做了一层DTK).
 
 主要原因如下:
 
