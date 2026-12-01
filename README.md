@@ -1,6 +1,6 @@
 # Kan-desktop-shell
 
-Omarchy desktop shell is tasteful Linux desktop shell by DHH. Read more at [omarchy.org](https://omarchy.org).
+Omarchy desktop shell is a tasteful Linux desktop shell by DHH. Read more at [omarchy.org](https://omarchy.org).
 
 This project(Kan-desktop-shell) is the customized desktop shell in Kan-Linux, based on DHH's omarchy desktop shell.
 
