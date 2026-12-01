@@ -1,8 +1,8 @@
-# Omarchy desktop shell
+# Kan-desktop-shell
 
 Omarchy desktop shell is tasteful Linux desktop shell by DHH. Read more at [omarchy.org](https://omarchy.org).
 
-This project is the customized desktop shell in Kan-Linux, based on DHH's omarchy desktop shell.
+This project(Kan-desktop-shell) is the customized desktop shell in Kan-Linux, based on DHH's omarchy desktop shell.
 
 在分析/调研了GNOME, KDE, xfce, lxqt, noctalia, Dux shell, Pop!_OS Comisc, Deepin DDE, Omarchy desktop shell等不同Linux 桌面后,  我们最终选择了Omarchy desktop shell 作为 当前 Kan-Linux的默认桌面.
 
@@ -24,7 +24,7 @@ Omarchy desktop shell的UI/UX设计对传统Linux桌面是很好的启发:到底
 
 本项目为完全开源项目,便于在Kan-Linux中修改,测试.
 
-欢迎UI/UX专家加入本项目.
+欢迎Rust, C++, UI/UX专家加入本项目,借鉴Omarchy desktop shell的设计理念,打造100%自有知识产权的kan-desktop-shell.
 
 
 
