@@ -1,28 +1,27 @@
 # Kan-desktop-shell
 
-在分析/调研了GNOME, KDE, xfce, lxqt, noctalia, Dux shell, Pop!_OS Comisc, Deepin DDE, Omarchy desktop shell等不同Linux 桌面后,  我们最终选择了[Omarchy desktop shell](https://github.com/omacom/omarchy) 作为 当前 Kan-Linux的默认桌面.
+After evaluating and researching various Linux desktop environments including GNOME, KDE, Xfce, LXQt, Noctalia, Dux Shell, Pop!_OS COSMIC, Deepin DDE, and Omarchy desktop shell, we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) as the default desktop for the current Kan-Linux release.
 
-主要原因如下:
+The primary reasons for this choice are as follows:
+- Distinctive aesthetic
+- A user experience that stands apart from desktops on conventional distributions
+- Highly flexible and easy to trim down
 
-- 有品味
+Key risks:
+- Tightly coupled to Quickshell. Upstream Quickshell has not received updates since 2026-10-22, likely because its core developer is a key member of the Omarchy Linux team. Consequently, we cannot guarantee a UX experience identical to official Omarchy Linux.
 
-- 与传统发行版的桌面截然不同的用户体验
+The UI/UX design of Omarchy desktop shell offers valuable inspiration for traditional Linux desktops: what constitutes better interaction design? Is the conventional, Windows-like UI/UX adopted by most classic Linux distributions inherently superior?
 
-- 易于裁剪(高度可裁剪)
+This codebase is fully open source, allowing straightforward modification and testing within Kan-Linux.
 
-主要风险:
+We welcome Rust, C++, and UI/UX specialists to join us. Drawing on the design philosophy of Omarchy desktop shell, we aim to build kan-desktop-shell with 100% independent intellectual property rights:
 
-- 与quickshell 高度绑定, 上游quickshell自2026-10-22日以来已经停止更新 (可能因为quickshell核心作者已经是Omarchy Linux核心成员),因而无法得到与Omarchy Linux完全一致的UX体验.
+- kan-desktop-shell is currently a maintained downstream fork of Omarchy desktop shell.
 
+- For the long term, we are exploring a full, clean-room implementation in C++ or Rust, following our established minimal UX design. This will eliminate dependency on the original codebase, while preserving the streamlined workflow we have refined.
 
-Omarchy desktop shell的UI/UX设计对传统Linux桌面是很好的启发:到底什么样的交互设计才是更好的交互设计?传统桌面发行版千篇一律的风格尤其是高度模仿Windows的UI/UX风格就一定好吗?
+- Until then, this fork remains our stable desktop solution for Kan-Linux, maintained under the MIT license.
 
-
-本项目为完全开源项目,便于在Kan-Linux中修改,测试.
-
-欢迎Rust, C++, UI/UX专家加入本项目,借鉴Omarchy desktop shell的设计理念,打造100%自有知识产权的kan-desktop-shell.
-
-为了便于沟通,交流,本项目默认使用中文.
 
 ## Branches
 
