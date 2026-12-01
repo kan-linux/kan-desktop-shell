@@ -38,11 +38,15 @@ We are interested in exploring alternative native implementations of kan-desktop
 - i18n-sync
   https://github.com/kan-linux/kan-desktop-shell/tree/i18n-sync, track upstream Omarchy desktop shell
 
+- kan-v0.3.2
+  https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.2, the released branch in Kan-Linux v0.3.2
+  
 - kan-v0.3.3
   https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.3, the released branch in Kan-Linux v0.3.3
 
-- kan-v0.3.2
-  https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.2, the released branch in Kan-Linux v0.3.2
+- kan-v0.3.4
+  https://github.com/kan-linux/kan-desktop-shell/tree/kan-v0.3.4, the released branch in Kan-Linux v0.3.4
+
 
 ## Acknowledgements
 - Thanks to [Omarchy's desktop shell](https://github.com/omacom/omarchy)
