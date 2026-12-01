@@ -3,8 +3,8 @@
 After evaluating and researching various Linux desktop environments including GNOME, KDE, Xfce, LXQt, Noctalia, Dux Shell, Pop!_OS COSMIC, Deepin DDE, and Omarchy desktop shell, we have selected [Omarchy desktop shell](https://github.com/omacom/omarchy) as the default desktop for the current Kan-Linux release.
 
 The primary reasons for this choice are as follows:
-- Distinctive aesthetic
-- A user experience that stands apart from desktops on conventional distributions
+- Tasteful desktop shell
+- A user experience that stands apart from desktops on conventional Linux distributions
 - Highly flexible and easy to trim down
 
 Key risks:
