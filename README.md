@@ -34,7 +34,6 @@ We welcome Rust, C++, and UI/UX specialists to join us. Drawing on the design ph
   https://github.com/kan-linux/kan-desktop-shell/tree/master, the default branch
 
 - quattro
-
   https://github.com/kan-linux/kan-desktop-shell/tree/quattro, track upstream Omarchy desktop shell
 
 - i18n-sync
